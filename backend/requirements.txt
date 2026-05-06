@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pymongo
+motor
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+pydantic[email]
+python-dotenv

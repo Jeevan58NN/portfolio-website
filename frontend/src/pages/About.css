@@ -1,0 +1,97 @@
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+
+.about-text, .about-timeline {
+  padding: 2.5rem;
+}
+
+.about-text h3, .about-timeline h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: var(--primary-cyan);
+}
+
+.about-text p {
+  margin-bottom: 1rem;
+  color: var(--text-dark);
+  font-size: 1.05rem;
+}
+
+.about-goals h4 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: var(--primary-purple);
+}
+
+.about-goals ul {
+  list-style: none;
+}
+
+.about-goals li {
+  margin-bottom: 0.8rem;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mt-4 {
+  margin-top: 2rem;
+}
+
+/* Timeline */
+.timeline {
+  position: relative;
+  padding-left: 30px;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 5px;
+  width: 2px;
+  height: 100%;
+  background: var(--glass-border);
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-dot {
+  position: absolute;
+  top: 5px;
+  left: -30px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--primary-cyan);
+  box-shadow: var(--neon-glow-cyan);
+}
+
+.timeline-date {
+  font-size: 0.85rem;
+  color: var(--primary-purple);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.timeline-title {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-light);
+}
+
+.timeline-item p {
+  color: var(--text-dark);
+  font-size: 0.95rem;
+}

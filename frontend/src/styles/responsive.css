@@ -1,0 +1,68 @@
+/* Breakpoint 1400px */
+@media (max-width: 1400px) {
+  .container {
+    max-width: 1140px;
+  }
+}
+
+/* Breakpoint 1200px */
+@media (max-width: 1200px) {
+  .container {
+    max-width: 960px;
+  }
+  .section-title {
+    font-size: 2.2rem;
+  }
+}
+
+/* Breakpoint 992px */
+@media (max-width: 992px) {
+  .container {
+    max-width: 720px;
+  }
+  .section-title {
+    font-size: 2rem;
+  }
+  .responsive-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+/* Breakpoint 768px */
+@media (max-width: 768px) {
+  .container {
+    max-width: 540px;
+  }
+  .section-title {
+    font-size: 1.8rem;
+  }
+  .responsive-grid {
+    grid-template-columns: 1fr !important;
+  }
+  
+  .navbar-links {
+    display: none; /* Hide on mobile initially */
+  }
+  
+  .hamburger {
+    display: flex !important;
+  }
+
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Breakpoint 576px */
+@media (max-width: 576px) {
+  .container {
+    padding: 0 var(--spacing-sm);
+  }
+  .section-title {
+    font-size: 1.5rem;
+  }
+  .section {
+    padding: 60px 0;
+  }
+}

@@ -1,0 +1,22 @@
+.wrapper-spacing {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.category-title {
+  font-size: 1.5rem;
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+  border-left: 4px solid var(--primary-cyan);
+  padding-left: 15px;
+  background: linear-gradient(90deg, rgba(0, 173, 181, 0.1) 0%, transparent 100%);
+  padding: 10px 15px;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+}
